@@ -35,14 +35,6 @@
       "active": true
     },
     {
-      "id": "energopomoc",
-      "kind": "pdf",
-      "title": "ENERGOPOMOC r. 2026",
-      "publishedAt": "2026-02-08",
-      "pdfHref": "https://osbdcadca.sk/wp-content/uploads/2026/07/Oznam-energopomoc.pdf",
-      "active": true
-    },
-    {
       "id": "cena-tepla-2025-2026",
       "kind": "article",
       "title": "Jednozložková cena tepla roky 2026, 2027",
@@ -67,6 +59,14 @@
           "href": "/uploads/documents/aktuality/jednozlozkova-cena-tepla-roky-2025-2026-mxq7jek3.pdf"
         }
       ],
+      "active": true
+    },
+    {
+      "id": "energopomoc",
+      "kind": "pdf",
+      "title": "ENERGOPOMOC r. 2026",
+      "publishedAt": "2026-02-08",
+      "pdfHref": "https://osbdcadca.sk/wp-content/uploads/2026/07/Oznam-energopomoc.pdf",
       "active": true
     },
     {
